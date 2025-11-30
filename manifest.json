@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "HTML 转 Markdown",
+  "version": "1.0",
+  "description": "一键将当前网页 HTML 转为 Markdown 并下载",
+  "permissions": ["activeTab", "scripting"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "HTML 转 Markdown"
+  }
+}
